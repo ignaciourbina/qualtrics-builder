@@ -1,0 +1,1242 @@
+{
+  "SurveyEntry": {
+    "SurveyID": "SV_6g1bkEcLPtkqrt4",
+    "SurveyName": "Survey-Template-v2",
+    "SurveyDescription": null,
+    "SurveyOwnerID": "UR_7aDaEZt4xncCqc6",
+    "SurveyBrandID": "stonybrookuniversity",
+    "DivisionID": null,
+    "SurveyLanguage": "EN",
+    "SurveyActiveResponseSet": "RS_egMjYarj3XbMIUS",
+    "SurveyStatus": "Inactive",
+    "SurveyStartDate": "0000-00-00 00:00:00",
+    "SurveyExpirationDate": "0000-00-00 00:00:00",
+    "SurveyCreationDate": "2025-06-04 15:45:45",
+    "CreatorID": "UR_7aDaEZt4xncCqc6",
+    "LastModified": "2025-06-04 15:47:39",
+    "LastAccessed": "0000-00-00 00:00:00",
+    "LastActivated": "0000-00-00 00:00:00",
+    "Deleted": null
+  },
+  "SurveyElements": [
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "BL",
+      "PrimaryAttribute": "Survey Blocks",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": [
+        {
+          "Type": "Default",
+          "Description": "Block-1",
+          "ID": "BL_8cvoCOLsAjxx03A",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID1"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID2"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID3"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID4"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID5"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID6"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID7"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID8"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID9"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID10"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID11"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID12"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID13"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID14"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID15"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID16"
+            }
+          ]
+        },
+        {
+          "Type": "Trash",
+          "Description": "Trash \/ Unused Questions",
+          "ID": "BL_eG4x0mW97sOE4Zg"
+        }
+      ]
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "FL",
+      "PrimaryAttribute": "Survey Flow",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "Flow": [
+          {
+            "ID": "BL_8cvoCOLsAjxx03A",
+            "Type": "Block",
+            "FlowID": "FL_2"
+          },
+          {
+            "ID": "BL_3yM24qEXy4nLsQ6",
+            "Type": "Standard",
+            "FlowID": "FL_3"
+          }
+        ],
+        "Properties": {
+          "Count": 3
+        },
+        "FlowID": "FL_1",
+        "Type": "Root"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "PL",
+      "PrimaryAttribute": "Preview Link",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "PreviewType": "Brand",
+        "PreviewID": "7a505158-c18a-4260-bc73-b009fb39689c"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "PROJ",
+      "PrimaryAttribute": "CORE",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": "1.1.0",
+      "Payload": {
+        "ProjectCategory": "CORE",
+        "SchemaVersion": "1.1.0"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "QC",
+      "PrimaryAttribute": "Survey Question Count",
+      "SecondaryAttribute": "7",
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "RS",
+      "PrimaryAttribute": "RS_egMjYarj3XbMIUS",
+      "SecondaryAttribute": "Default Response Set",
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SCO",
+      "PrimaryAttribute": "Scoring",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "ScoringCategories": [],
+        "ScoringCategoryGroups": [],
+        "ScoringSummaryCategory": null,
+        "ScoringSummaryAfterQuestions": 0,
+        "ScoringSummaryAfterSurvey": 0,
+        "DefaultScoringCategory": null,
+        "AutoScoringCategory": null
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SO",
+      "PrimaryAttribute": "Survey Options",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "BackButton": "false",
+        "SaveAndContinue": "true",
+        "SurveyProtection": "PublicSurvey",
+        "BallotBoxStuffingPrevention": "false",
+        "NoIndex": "Yes",
+        "SecureResponseFiles": "true",
+        "SurveyExpiration": "None",
+        "SurveyTermination": "DefaultMessage",
+        "Header": "",
+        "Footer": "",
+        "ProgressBarDisplay": "None",
+        "PartialData": "+1 week",
+        "ValidationMessage": "",
+        "PreviousButton": "",
+        "NextButton": "",
+        "SurveyTitle": "Qualtrics Survey | Qualtrics Experience Management",
+        "SkinLibrary": "stonybrookuniversity",
+        "SkinType": "templated",
+        "Skin": {
+          "brandingId": "8472729449",
+          "templateId": "*base",
+          "overrides": null
+        },
+        "NewScoring": 1,
+        "SurveyMetaDescription": "The most powerful, simple and trusted way to gather experience data. Start your journey to experience management and try a free account today.",
+        "SurveyName": "Survey-Template-v2"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID1",
+      "SecondaryAttribute": "Generally speaking, do you usually think of yourself as a Democrat, a Republican, an independent, or what?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Generally speaking, do you usually think of yourself as a Democrat, a Republican, an independent, or what?",
+        "DataExportTag": "Q1",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Generally speaking, do you usually think of yourself as a Democrat, a Republican, an independent, or what?",
+        "Choices": {
+          "1": {
+            "Display": "Democrat"
+          },
+          "2": {
+            "Display": "Republican"
+          },
+          "3": {
+            "Display": "Independent"
+          },
+          "4": {
+            "Display": "Other party (SPECIFY)"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 1,
+        "QuestionID": "QID1"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID2",
+      "SecondaryAttribute": "Would you call yourself a strong ${q://QID1/ChoiceGroup/SelectedChoices} or a not very strong ${q://QID1/ChoiceGroup/SelectedChoices}?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Would you call yourself a strong ${q://QID1/ChoiceGroup/SelectedChoices} or a not very strong ${q://QID1/ChoiceGroup/SelectedChoices}?",
+        "DataExportTag": "Q2",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Would you call yourself a strong ${q://QID1/ChoiceGroup/SelectedChoices} or a not very strong ${q://QID1/ChoiceGroup/SelectedChoices}?",
+        "Choices": {
+          "1": {
+            "Display": "Strong"
+          },
+          "2": {
+            "Display": "Not very strong"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID2"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID3",
+      "SecondaryAttribute": "Do you think of yourself as closer to the Republican Party or to the Democratic Party?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Do you think of yourself as closer to the Republican Party or to the Democratic Party?",
+        "DataExportTag": "Q3",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Do you think of yourself as closer to the Republican Party or to the Democratic Party?",
+        "Choices": {
+          "1": {
+            "Display": "Closer to Republican"
+          },
+          "2": {
+            "Display": "Neither"
+          },
+          "3": {
+            "Display": "Closer to Democratic"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID3"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID4",
+      "SecondaryAttribute": "When it comes to politics, do you usually think of yourself as\u2026",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "When it comes to politics, do you usually think of yourself as\u2026",
+        "DataExportTag": "Q4",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "When it comes to politics, do you usually think of yourself as\u2026",
+        "Choices": {
+          "1": {
+            "Display": "Extremely Liberal"
+          },
+          "2": {
+            "Display": "Liberal"
+          },
+          "3": {
+            "Display": "Slightly Liberal"
+          },
+          "4": {
+            "Display": "Moderate / Middle of the Road"
+          },
+          "5": {
+            "Display": "Slightly Conservative"
+          },
+          "6": {
+            "Display": "Conservative"
+          },
+          "7": {
+            "Display": "Extremely Conservative"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 8,
+        "NextAnswerId": 1,
+        "QuestionID": "QID4"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID5",
+      "SecondaryAttribute": "Thinking about the 2024 U.S. Presidential election, which candidate did you support or prefer?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thinking about the 2024 U.S. Presidential election, which candidate did you support or prefer?",
+        "DataExportTag": "Q5",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Thinking about the 2024 U.S. Presidential election, which candidate did you support or prefer?",
+        "Choices": {
+          "1": {
+            "Display": "Donald Trump"
+          },
+          "2": {
+            "Display": "Kamala Harris"
+          },
+          "3": {
+            "Display": "Someone else"
+          },
+          "4": {
+            "Display": "I did not support or prefer any particular candidate"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 1,
+        "QuestionID": "QID5"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID6",
+      "SecondaryAttribute": "Thinking about the 2020 U.S. Presidential election, which candidate did you support or prefer?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thinking about the 2020 U.S. Presidential election, which candidate did you support or prefer?",
+        "DataExportTag": "Q6",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Thinking about the 2020 U.S. Presidential election, which candidate did you support or prefer?",
+        "Choices": {
+          "1": {
+            "Display": "Donald Trump"
+          },
+          "2": {
+            "Display": "Joe Biden"
+          },
+          "3": {
+            "Display": "Someone else"
+          },
+          "4": {
+            "Display": "I did not support or prefer any particular candidate"
+          },
+          "5": {
+            "Display": "I do not remember"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID6"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID7",
+      "SecondaryAttribute": "Were you or someone close to you negatively affected by one of President Donald Trump's immigration policies during his first term (2017-2021)?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Were you or someone close to you negatively affected by one of President Donald Trump's immigration policies during his first term (2017-2021)?",
+        "DataExportTag": "Q7",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Were you or someone close to you negatively affected by one of President Donald Trump's immigration policies during his first term (2017-2021)?",
+        "Choices": {
+          "1": {
+            "Display": "Yes, I was personally affected."
+          },
+          "2": {
+            "Display": "Yes, someone close to me was affected."
+          },
+          "3": {
+            "Display": "Yes, both I and someone close to me were affected."
+          },
+          "4": {
+            "Display": "No, neither I nor anyone close to me was affected."
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 1,
+        "QuestionID": "QID7"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID8",
+      "SecondaryAttribute": "Here are characteristics that may or may not apply to you. Please indicate the extent to which you agree or disagree:",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Here are characteristics that may or may not apply to you. Please indicate the extent to which you agree or disagree:",
+        "DefaultChoices": false,
+        "DataExportTag": "Q8",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline",
+          "ChoiceColumnWidth": 25,
+          "RepeatHeaders": "none",
+          "WhiteSpace": "OFF",
+          "MobileFirst": true,
+          "Autoscale": {
+            "XScale": {
+              "Name": "hedonic",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Here are characteristics that may or may not apply to you. Please indicate the extent to which you agree or disagree:",
+        "Choices": {
+          "1": {
+            "Display": "I see myself as anxious, easily upset"
+          },
+          "2": {
+            "Display": "I feel threatened easily."
+          },
+          "3": {
+            "Display": "I worry about things."
+          },
+          "4": {
+            "Display": "I am afraid of many things."
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "Strongly disagree"
+          },
+          "2": {
+            "Display": "Disagree"
+          },
+          "3": {
+            "Display": "Somewhat disagree"
+          },
+          "4": {
+            "Display": "Neither agree nor disagree"
+          },
+          "5": {
+            "Display": "Somewhat agree"
+          },
+          "6": {
+            "Display": "Agree"
+          },
+          "7": {
+            "Display": "Strongly agree"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 8,
+        "ChoiceDataExportTags": false,
+        "QuestionID": "QID8"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID9",
+      "SecondaryAttribute": "How worried are you about losing your job in the near future?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How worried are you about losing your job in the near future?",
+        "DataExportTag": "Q9",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "How worried are you about losing your job in the near future?",
+        "Choices": {
+          "1": {
+            "Display": "Extremely worried"
+          },
+          "2": {
+            "Display": "Very worried"
+          },
+          "3": {
+            "Display": "Moderately worried"
+          },
+          "4": {
+            "Display": "A little worried"
+          },
+          "5": {
+            "Display": "Not at all worried"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID9"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID10",
+      "SecondaryAttribute": "So far as you and your family are concerned, how worried are you about your current financial situation?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "So far as you and your family are concerned, how worried are you about your current financial situation?",
+        "DataExportTag": "Q10",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "So far as you and your family are concerned, how worried are you about your current financial situation?",
+        "Choices": {
+          "1": {
+            "Display": "Extremely worried"
+          },
+          "2": {
+            "Display": "Very worried"
+          },
+          "3": {
+            "Display": "Moderately worried"
+          },
+          "4": {
+            "Display": "A little worried"
+          },
+          "5": {
+            "Display": "Not at all worried"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID10"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID11",
+      "SecondaryAttribute": "Thinking about your personal economic well-being, how hopeful do you feel?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thinking about your personal economic well-being, how hopeful do you feel?",
+        "DataExportTag": "Q11",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Thinking about your personal economic well-being, how hopeful do you feel?",
+        "Choices": {
+          "1": {
+            "Display": "Extremely hopeful"
+          },
+          "2": {
+            "Display": "Very hopeful"
+          },
+          "3": {
+            "Display": "Moderately hopeful"
+          },
+          "4": {
+            "Display": "A little hopeful"
+          },
+          "5": {
+            "Display": "Not at all hopeful"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID11"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID12",
+      "SecondaryAttribute": "Imagine that we roll a fair, six-sided die 1,000 times. Out of 1,000 rolls, how many times do you think the die would come up even (2, 4, or 6)?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Imagine that we roll a fair, six-sided die 1,000 times. Out of 1,000 rolls, how many times do you think the die would come up even (2, 4, or 6)?",
+        "DefaultChoices": false,
+        "DataExportTag": "Q12",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Imagine that we roll a fair, six-sided die 1,000 times. Out of 1,000 rolls, how many times do you think the die would come up even (2, 4, or 6)?",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None",
+            "MinChars": "1",
+            "ContentType": null,
+            "ValidDateType": "DateWithFormat",
+            "ValidPhoneType": "ValidUSPhone",
+            "ValidZipType": "ValidUSZip",
+            "ValidNumber": {
+              "Min": "",
+              "Max": "",
+              "NumDecimals": ""
+            }
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID12"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID13",
+      "SecondaryAttribute": "In the BIG BUCKS LOTTERY, the chance of winning a $10.00 prize is 1%. If 1,000 people each buy a single ticket, how many would win a $10.00 prize?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "In the BIG BUCKS LOTTERY, the chance of winning a $10.00 prize is 1%. If 1,000 people each buy a single ticket, how many would win a $10.00 prize?",
+        "DefaultChoices": false,
+        "DataExportTag": "Q13",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "In the BIG BUCKS LOTTERY, the chance of winning a $10.00 prize is 1%. If 1,000 people each buy a single ticket, how many would win a $10.00 prize?",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None",
+            "MinChars": "1",
+            "ContentType": null,
+            "ValidDateType": "DateWithFormat",
+            "ValidPhoneType": "ValidUSPhone",
+            "ValidZipType": "ValidUSZip",
+            "ValidNumber": {
+              "Min": "",
+              "Max": "",
+              "NumDecimals": ""
+            }
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID13"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID14",
+      "SecondaryAttribute": "In the ACME PUBLISHING SWEEPSTAKES, the chance of winning a car is 1 in 1,000. What percent of tickets win a car?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "In the ACME PUBLISHING SWEEPSTAKES, the chance of winning a car is 1 in 1,000. What percent of tickets win a car?",
+        "DefaultChoices": false,
+        "DataExportTag": "Q14",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "In the ACME PUBLISHING SWEEPSTAKES, the chance of winning a car is 1 in 1,000. What percent of tickets win a car?",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None",
+            "MinChars": "1",
+            "ContentType": null,
+            "ValidDateType": "DateWithFormat",
+            "ValidPhoneType": "ValidUSPhone",
+            "ValidZipType": "ValidUSZip",
+            "ValidNumber": {
+              "Min": "",
+              "Max": "",
+              "NumDecimals": ""
+            }
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID14"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID15",
+      "SecondaryAttribute": "Now, please indicate how much you worry, if at all, about the impact of the number of immigrants in America on each of the following:",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Now, please indicate how much you worry, if at all, about the impact of the number of immigrants in America on each of the following:",
+        "DefaultChoices": false,
+        "DataExportTag": "Q15",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline",
+          "ChoiceColumnWidth": 25,
+          "RepeatHeaders": "none",
+          "WhiteSpace": "OFF",
+          "MobileFirst": true,
+          "Autoscale": {
+            "XScale": {
+              "Name": "hedonic",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Now, please indicate how much you worry, if at all, about the impact of the number of immigrants in America on each of the following:",
+        "Choices": {
+          "1": {
+            "Display": "Crime rates"
+          },
+          "2": {
+            "Display": "National economy"
+          },
+          "3": {
+            "Display": "Social benefits and services"
+          },
+          "4": {
+            "Display": "American culture"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "Not at all worried"
+          },
+          "2": {
+            "Display": "A little worried"
+          },
+          "3": {
+            "Display": "Moderately worried"
+          },
+          "4": {
+            "Display": "Very worried"
+          },
+          "5": {
+            "Display": "Extremely worried"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 6,
+        "ChoiceDataExportTags": false,
+        "QuestionID": "QID15"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID16",
+      "SecondaryAttribute": "How much do you agree that discrimination against Whites has become as big a problem as discrimination against racial minorities?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How much do you agree that discrimination against Whites has become as big a problem as discrimination against racial minorities?",
+        "DataExportTag": "Q16",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "How much do you agree that discrimination against Whites has become as big a problem as discrimination against racial minorities?",
+        "Choices": {
+          "1": {
+            "Display": "Strongly agree"
+          },
+          "2": {
+            "Display": "Agree"
+          },
+          "3": {
+            "Display": "Somewhat agree"
+          },
+          "4": {
+            "Display": "Neither agree nor disagree"
+          },
+          "5": {
+            "Display": "Somewhat disagree"
+          },
+          "6": {
+            "Display": "Disagree"
+          },
+          "7": {
+            "Display": "Strongly disagree"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 8,
+        "NextAnswerId": 1,
+        "QuestionID": "QID16"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "STAT",
+      "PrimaryAttribute": "Survey Statistics",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "MobileCompatible": true,
+        "ID": "Survey Statistics"
+      }
+    }
+  ]
+}

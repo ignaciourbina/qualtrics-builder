@@ -1,0 +1,872 @@
+{
+  "SurveyEntry": {
+    "SurveyID": "SV_6g1bkEcLPtkqrt4",
+    "SurveyName": "Friends and Politics",
+    "SurveyDescription": null,
+    "SurveyOwnerID": "UR_me",
+    "SurveyBrandID": "myuni",
+    "DivisionID": null,
+    "SurveyLanguage": "EN",
+    "SurveyActiveResponseSet": "RS_egMjYarj3XbMIUS",
+    "SurveyStatus": "Inactive",
+    "SurveyStartDate": "0000-00-00 00:00:00",
+    "SurveyExpirationDate": "0000-00-00 00:00:00",
+    "SurveyCreationDate": "2025-06-04 15:45:45",
+    "CreatorID": "UR_me",
+    "LastModified": "2025-06-04 15:47:39",
+    "LastAccessed": "0000-00-00 00:00:00",
+    "LastActivated": "0000-00-00 00:00:00",
+    "Deleted": null
+  },
+  "SurveyElements": [
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "BL",
+      "PrimaryAttribute": "Survey Blocks",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": [
+        {
+          "Type": "Default",
+          "Description": "Block-1",
+          "ID": "BL_8cvoCOLsAjxx03A",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID78"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID79"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID80"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID81"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID82"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID83"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID84"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID85"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID86"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID87"
+            }
+          ]
+        },
+        {
+          "Type": "Trash",
+          "Description": "Trash / Unused Questions",
+          "ID": "BL_eG4x0mW97sOE4Zg"
+        }
+      ]
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "FL",
+      "PrimaryAttribute": "Survey Flow",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "Flow": [
+          {
+            "ID": "BL_8cvoCOLsAjxx03A",
+            "Type": "Block",
+            "FlowID": "FL_2"
+          },
+          {
+            "ID": "BL_3yM24qEXy4nLsQ6",
+            "Type": "Standard",
+            "FlowID": "FL_3"
+          }
+        ],
+        "Properties": {
+          "Count": 3
+        },
+        "FlowID": "FL_1",
+        "Type": "Root"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "PL",
+      "PrimaryAttribute": "Preview Link",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "PreviewType": "Brand",
+        "PreviewID": "7a505158-c18a-4260-bc73-b009fb39689c"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "PROJ",
+      "PrimaryAttribute": "CORE",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": "1.1.0",
+      "Payload": {
+        "ProjectCategory": "CORE",
+        "SchemaVersion": "1.1.0"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "QC",
+      "PrimaryAttribute": "Survey Question Count",
+      "SecondaryAttribute": "0",
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "RS",
+      "PrimaryAttribute": "RS_egMjYarj3XbMIUS",
+      "SecondaryAttribute": "Default Response Set",
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SCO",
+      "PrimaryAttribute": "Scoring",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "ScoringCategories": [],
+        "ScoringCategoryGroups": [],
+        "ScoringSummaryCategory": null,
+        "ScoringSummaryAfterQuestions": 0,
+        "ScoringSummaryAfterSurvey": 0,
+        "DefaultScoringCategory": null,
+        "AutoScoringCategory": null
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SO",
+      "PrimaryAttribute": "Survey Options",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "BackButton": "false",
+        "SaveAndContinue": "true",
+        "SurveyProtection": "PublicSurvey",
+        "BallotBoxStuffingPrevention": "false",
+        "NoIndex": "Yes",
+        "SecureResponseFiles": "true",
+        "SurveyExpiration": "None",
+        "SurveyTermination": "DefaultMessage",
+        "Header": "",
+        "Footer": "",
+        "ProgressBarDisplay": "None",
+        "PartialData": "+1 week",
+        "ValidationMessage": "",
+        "PreviousButton": "",
+        "NextButton": "",
+        "SurveyTitle": "Qualtrics Survey | Qualtrics Experience Management",
+        "SkinLibrary": "myuni",
+        "SkinType": "templated",
+        "Skin": {
+          "brandingId": "8472729449",
+          "templateId": "*base",
+          "overrides": null
+        },
+        "NewScoring": 1,
+        "SurveyMetaDescription": "The most powerful, simple and trusted way to gather experience data. Start your journey to experience management and try a free account today.",
+        "SurveyName": "Friends and Politics"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "STAT",
+      "PrimaryAttribute": "Survey Statistics",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "MobileCompatible": true,
+        "ID": "Survey Statistics"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID78",
+      "SecondaryAttribute": "How many of your close friends are politically conservative?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How many of your close friends are politically conservative?",
+        "DataExportTag": "Q78",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "How many of your close friends are politically conservative?",
+        "Choices": {
+          "1": {
+            "Display": "None of them"
+          },
+          "2": {
+            "Display": "Almost none of them"
+          },
+          "3": {
+            "Display": "A few of them"
+          },
+          "4": {
+            "Display": "About half of them"
+          },
+          "5": {
+            "Display": "Most of them"
+          },
+          "6": {
+            "Display": "Almost all of them"
+          },
+          "7": {
+            "Display": "All of them"
+          },
+          "8": {
+            "Display": "Don't know"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 9,
+        "NextAnswerId": 1,
+        "QuestionID": "QID78"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID79",
+      "SecondaryAttribute": "How many of your close friends are politically liberal?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How many of your close friends are politically liberal?",
+        "DataExportTag": "Q79",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "How many of your close friends are politically liberal?",
+        "Choices": {
+          "1": {
+            "Display": "None of them"
+          },
+          "2": {
+            "Display": "Almost none of them"
+          },
+          "3": {
+            "Display": "A few of them"
+          },
+          "4": {
+            "Display": "About half of them"
+          },
+          "5": {
+            "Display": "Most of them"
+          },
+          "6": {
+            "Display": "Almost all of them"
+          },
+          "7": {
+            "Display": "All of them"
+          },
+          "8": {
+            "Display": "Don't know"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 9,
+        "NextAnswerId": 1,
+        "QuestionID": "QID79"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID80",
+      "SecondaryAttribute": "How many of your close friends are politically moderate?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How many of your close friends are politically moderate?",
+        "DataExportTag": "Q80",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "How many of your close friends are politically moderate?",
+        "Choices": {
+          "1": {
+            "Display": "None of them"
+          },
+          "2": {
+            "Display": "Almost none of them"
+          },
+          "3": {
+            "Display": "A few of them"
+          },
+          "4": {
+            "Display": "About half of them"
+          },
+          "5": {
+            "Display": "Most of them"
+          },
+          "6": {
+            "Display": "Almost all of them"
+          },
+          "7": {
+            "Display": "All of them"
+          },
+          "8": {
+            "Display": "Don't know"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 9,
+        "NextAnswerId": 1,
+        "QuestionID": "QID80"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID81",
+      "SecondaryAttribute": "Earlier you mentioned that your political views are [insert ideology rating - Q3]. How much do your political views reflect your moral beliefs and convictions?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Earlier you mentioned that your political views are [insert ideology rating - Q3]. How much do your political views reflect your moral beliefs and convictions?",
+        "DataExportTag": "Q81",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Earlier you mentioned that your political views are [insert ideology rating - Q3]. How much do your political views reflect your moral beliefs and convictions?",
+        "Choices": {
+          "1": {
+            "Display": "Not at all"
+          },
+          "2": {
+            "Display": "Slightly"
+          },
+          "3": {
+            "Display": "Moderately"
+          },
+          "4": {
+            "Display": "Much"
+          },
+          "5": {
+            "Display": "Very much"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID81"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID82",
+      "SecondaryAttribute": "How much do your political views come from your fundamental beliefs about right and wrong?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How much do your political views come from your fundamental beliefs about right and wrong?",
+        "DataExportTag": "Q82",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "How much do your political views come from your fundamental beliefs about right and wrong?",
+        "Choices": {
+          "1": {
+            "Display": "Not at all"
+          },
+          "2": {
+            "Display": "Slightly"
+          },
+          "3": {
+            "Display": "Moderately"
+          },
+          "4": {
+            "Display": "Much"
+          },
+          "5": {
+            "Display": "Very much"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID82"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID83",
+      "SecondaryAttribute": "What is your gender?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "What is your gender?",
+        "DataExportTag": "Q83",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "What is your gender?",
+        "Choices": {
+          "1": {
+            "Display": "Male"
+          },
+          "2": {
+            "Display": "Female"
+          },
+          "3": {
+            "Display": "Other"
+          },
+          "4": {
+            "Display": "Prefer not to say"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 1,
+        "QuestionID": "QID83"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID84",
+      "SecondaryAttribute": "What is your race or ethnicity? (Select all that apply)",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "What is your race or ethnicity? (Select all that apply)",
+        "DataExportTag": "Q84",
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "What is your race or ethnicity? (Select all that apply)",
+        "Choices": {
+          "1": {
+            "Display": "White"
+          },
+          "2": {
+            "Display": "Black or African American"
+          },
+          "3": {
+            "Display": "Hispanic or Latino"
+          },
+          "4": {
+            "Display": "Asian"
+          },
+          "5": {
+            "Display": "American Indian or Alaska Native"
+          },
+          "6": {
+            "Display": "Native Hawaiian or Other Pacific Islander"
+          },
+          "7": {
+            "Display": "Other (please specify)"
+          },
+          "8": {
+            "Display": "Prefer not to say"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 9,
+        "NextAnswerId": 1,
+        "QuestionID": "QID84"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID85",
+      "SecondaryAttribute": "What is your age? Please enter your age in years (18 \u2013 65; enter 65 if 65 or older).",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "What is your age? Please enter your age in years (18 \u2013 65; enter 65 if 65 or older).",
+        "DefaultChoices": false,
+        "DataExportTag": "Q85",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "What is your age? Please enter your age in years (18 \u2013 65; enter 65 if 65 or older).",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None",
+            "MinChars": "1",
+            "ContentType": null,
+            "ValidDateType": "DateWithFormat",
+            "ValidPhoneType": "ValidUSPhone",
+            "ValidZipType": "ValidUSZip",
+            "ValidNumber": {
+              "Min": "",
+              "Max": "",
+              "NumDecimals": ""
+            }
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID85"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID86",
+      "SecondaryAttribute": "What is the highest level of school you have completed or the highest degree you have received?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "What is the highest level of school you have completed or the highest degree you have received?",
+        "DataExportTag": "Q86",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "What is the highest level of school you have completed or the highest degree you have received?",
+        "Choices": {
+          "1": {
+            "Display": "Less than high school diploma"
+          },
+          "2": {
+            "Display": "High school diploma or equivalent"
+          },
+          "3": {
+            "Display": "Some college"
+          },
+          "4": {
+            "Display": "Bachelor\u2019s degree"
+          },
+          "5": {
+            "Display": "Graduate degree"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID86"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID87",
+      "SecondaryAttribute": "Thinking about your life these days, do you ever attend religious services, apart from occasional weddings, baptisms or funerals?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thinking about your life these days, do you ever attend religious services, apart from occasional weddings, baptisms or funerals?",
+        "DataExportTag": "Q87",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Thinking about your life these days, do you ever attend religious services, apart from occasional weddings, baptisms or funerals?",
+        "Choices": {
+          "1": {
+            "Display": "Every week"
+          },
+          "2": {
+            "Display": "Almost every week"
+          },
+          "3": {
+            "Display": "Once or twice a month"
+          },
+          "4": {
+            "Display": "A few times a year"
+          },
+          "5": {
+            "Display": "Never, but I am religious"
+          },
+          "6": {
+            "Display": "Never, I am not religious"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 7,
+        "NextAnswerId": 1,
+        "QuestionID": "QID87"
+      }
+    }
+  ]
+}

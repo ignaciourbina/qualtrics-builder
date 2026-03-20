@@ -1,0 +1,15 @@
+After Lunch:
+
+ - Post Lecture Part 2.
+   - Total prob rule
+   - Prob trees
+   - Bayes Rule fun videos.
+
+ - Emails.
+
+---
+
+
+To Do -- Econ Game App:
+
+ - Fix the handling of players in which partner dropped in the middle of the experiment.

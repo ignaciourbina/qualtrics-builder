@@ -1,0 +1,2008 @@
+{
+  "SurveyEntry": {
+    "SurveyID": "SV_6g1bkEcLPtkqrt4",
+    "SurveyName": "Survey-Template-v2",
+    "SurveyDescription": null,
+    "SurveyOwnerID": "UR_7aDaEZt4xncCqc6",
+    "SurveyBrandID": "stonybrookuniversity",
+    "DivisionID": null,
+    "SurveyLanguage": "EN",
+    "SurveyActiveResponseSet": "RS_egMjYarj3XbMIUS",
+    "SurveyStatus": "Inactive",
+    "SurveyStartDate": "0000-00-00 00:00:00",
+    "SurveyExpirationDate": "0000-00-00 00:00:00",
+    "SurveyCreationDate": "2025-06-04 15:45:45",
+    "CreatorID": "UR_7aDaEZt4xncCqc6",
+    "LastModified": "2025-06-04 15:47:39",
+    "LastAccessed": "0000-00-00 00:00:00",
+    "LastActivated": "0000-00-00 00:00:00",
+    "Deleted": null
+  },
+  "SurveyElements": [
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "BL",
+      "PrimaryAttribute": "Survey Blocks",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": [
+        {
+          "Type": "Default",
+          "Description": "Block-1",
+          "ID": "BL_8cvoCOLsAjxx03A",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID48"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID49"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID50"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID51"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID52"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID53"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID54"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID55"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID56"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID57"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID58"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID59"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID60"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID61"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID62"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID63"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID64"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID65"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID66"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID67"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID68"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID69"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID70"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID71"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID72"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID73"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID74"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID75"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID76"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID77"
+            }
+          ]
+        },
+        {
+          "Type": "Trash",
+          "Description": "Trash \/ Unused Questions",
+          "ID": "BL_eG4x0mW97sOE4Zg"
+        }
+      ]
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "FL",
+      "PrimaryAttribute": "Survey Flow",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "Flow": [
+          {
+            "ID": "BL_8cvoCOLsAjxx03A",
+            "Type": "Block",
+            "FlowID": "FL_2"
+          },
+          {
+            "ID": "BL_3yM24qEXy4nLsQ6",
+            "Type": "Standard",
+            "FlowID": "FL_3"
+          }
+        ],
+        "Properties": {
+          "Count": 3
+        },
+        "FlowID": "FL_1",
+        "Type": "Root"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "PL",
+      "PrimaryAttribute": "Preview Link",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "PreviewType": "Brand",
+        "PreviewID": "7a505158-c18a-4260-bc73-b009fb39689c"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "PROJ",
+      "PrimaryAttribute": "CORE",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": "1.1.0",
+      "Payload": {
+        "ProjectCategory": "CORE",
+        "SchemaVersion": "1.1.0"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "QC",
+      "PrimaryAttribute": "Survey Question Count",
+      "SecondaryAttribute": "7",
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "RS",
+      "PrimaryAttribute": "RS_egMjYarj3XbMIUS",
+      "SecondaryAttribute": "Default Response Set",
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SCO",
+      "PrimaryAttribute": "Scoring",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "ScoringCategories": [],
+        "ScoringCategoryGroups": [],
+        "ScoringSummaryCategory": null,
+        "ScoringSummaryAfterQuestions": 0,
+        "ScoringSummaryAfterSurvey": 0,
+        "DefaultScoringCategory": null,
+        "AutoScoringCategory": null
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SO",
+      "PrimaryAttribute": "Survey Options",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "BackButton": "false",
+        "SaveAndContinue": "true",
+        "SurveyProtection": "PublicSurvey",
+        "BallotBoxStuffingPrevention": "false",
+        "NoIndex": "Yes",
+        "SecureResponseFiles": "true",
+        "SurveyExpiration": "None",
+        "SurveyTermination": "DefaultMessage",
+        "Header": "",
+        "Footer": "",
+        "ProgressBarDisplay": "None",
+        "PartialData": "+1 week",
+        "ValidationMessage": "",
+        "PreviousButton": "",
+        "NextButton": "",
+        "SurveyTitle": "Qualtrics Survey | Qualtrics Experience Management",
+        "SkinLibrary": "stonybrookuniversity",
+        "SkinType": "templated",
+        "Skin": {
+          "brandingId": "8472729449",
+          "templateId": "*base",
+          "overrides": null
+        },
+        "NewScoring": 1,
+        "SurveyMetaDescription": "The most powerful, simple and trusted way to gather experience data. Start your journey to experience management and try a free account today.",
+        "SurveyName": "Survey-Template-v2"
+      }
+    },
+        {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID48",
+      "SecondaryAttribute": "How willing are you to take risks in general? (0 = Completely unwilling, 10 = Very willing)<br><b>Please enter a number from 0 to 10:</b>",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How willing are you to take risks in general? (0 = Completely unwilling, 10 = Very willing)<br><b>Please enter a number from 0 to 10:</b>",
+        "DefaultChoices": false,
+        "DataExportTag": "Q48",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "How willing are you to take risks in general? (0 = Completely unwilling, 10 = Very willing)<br><b>Please enter a number from 0 to 10:</b>",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None",
+            "MinChars": "1",
+            "ContentType": null,
+            "ValidDateType": "DateWithFormat",
+            "ValidPhoneType": "ValidUSPhone",
+            "ValidZipType": "ValidUSZip",
+            "ValidNumber": {
+              "Min": "",
+              "Max": "",
+              "NumDecimals": ""
+            }
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID48"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID49",
+      "SecondaryAttribute": "<p><b>Now please imagine the following situation:</b></p>\n<p>You can choose between a <b>sure payment</b> and a <b>draw</b> with a 50 % chance of receiving <b>[$X]</b> and a 50 % chance of receiving nothing.</p>\n<p>We will present <b>five</b> different versions of this situation. In each one, tell us which option you would choose if this were a real decision.</p>\n<p><i>Option A:</i> 50 % chance to receive <b>[$X]</b>, 50 % chance of nothing<br>\n<i>Option B:</i> A sure payment amount (adjusted each round)</p>\n<p>The sure payment updates based on your previous choices to estimate your certainty equivalent (CE).</p>",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<p><b>Now please imagine the following situation:</b></p>\n<p>You can choose between a <b>sure payment</b> and a <b>draw</b> with a 50 % chance of receiving <b>[$X]</b> and a 50 % chance of receiving nothing.</p>\n<p>We will present <b>five</b> different versions of this situation. In each one, tell us which option you would choose if this were a real decision.</p>\n<p><i>Option A:</i> 50 % chance to receive <b>[$X]</b>, 50 % chance of nothing<br>\n<i>Option B:</i> A sure payment amount (adjusted each round)</p>\n<p>The sure payment updates based on your previous choices to estimate your certainty equivalent (CE).</p>",
+        "DefaultChoices": false,
+        "DataExportTag": "Q49",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "<p><b>Now please imagine the following situation:</b></p>\n<p>You can choose between a <b>sure payment</b> and a <b>draw</b> with a 50 % chance of receiving <b>[$X]</b> and a 50 % chance of receiving nothing.</p>\n<p>We will present <b>five</b> different versions of this situation. In each one, tell us which option you would choose if this were a real decision.</p>\n<p><i>Option A:</i> 50 % chance to receive <b>[$X]</b>, 50 % chance of nothing<br>\n<i>Option B:</i> A sure payment amount (adjusted each round)</p>\n<p>The sure payment updates based on your previous choices to estimate your certainty equivalent (CE).</p>",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID49"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID50",
+      "SecondaryAttribute": "Round 1: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 1: Which option would you choose?",
+        "DataExportTag": "Q50",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 1: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 50 % chance to receive [$X], 50 % chance of nothing"
+          },
+          "2": {
+            "Display": "Option B \u2013 A sure payment of [$Y]"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID50"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID51",
+      "SecondaryAttribute": "Round 2: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 2: Which option would you choose?",
+        "DataExportTag": "Q51",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 2: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 50 % chance to receive [$X], 50 % chance of nothing"
+          },
+          "2": {
+            "Display": "Option B \u2013 A sure payment of [$Y]"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID51"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID52",
+      "SecondaryAttribute": "Round 3: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 3: Which option would you choose?",
+        "DataExportTag": "Q52",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 3: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 50 % chance to receive [$X], 50 % chance of nothing"
+          },
+          "2": {
+            "Display": "Option B \u2013 A sure payment of [$Y]"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID52"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID53",
+      "SecondaryAttribute": "Round 4: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 4: Which option would you choose?",
+        "DataExportTag": "Q53",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 4: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 50 % chance to receive [$X], 50 % chance of nothing"
+          },
+          "2": {
+            "Display": "Option B \u2013 A sure payment of [$Y]"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID53"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID54",
+      "SecondaryAttribute": "Round 5: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 5: Which option would you choose?",
+        "DataExportTag": "Q54",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 5: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 50 % chance to receive [$X], 50 % chance of nothing"
+          },
+          "2": {
+            "Display": "Option B \u2013 A sure payment of [$Y]"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID54"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID55",
+      "SecondaryAttribute": "How willing are you to give up some income today in order to receive more income in 12 months? (0 = Completely unwilling, 10 = Very willing)<br><b>Please enter a number from 0 to 10:</b>",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How willing are you to give up some income today in order to receive more income in 12 months? (0 = Completely unwilling, 10 = Very willing)<br><b>Please enter a number from 0 to 10:</b>",
+        "DefaultChoices": false,
+        "DataExportTag": "Q55",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "How willing are you to give up some income today in order to receive more income in 12 months? (0 = Completely unwilling, 10 = Very willing)<br><b>Please enter a number from 0 to 10:</b>",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None",
+            "MinChars": "1",
+            "ContentType": null,
+            "ValidDateType": "DateWithFormat",
+            "ValidPhoneType": "ValidUSPhone",
+            "ValidZipType": "ValidUSZip",
+            "ValidNumber": {
+              "Min": "",
+              "Max": "",
+              "NumDecimals": ""
+            }
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID55"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID56",
+      "SecondaryAttribute": "<p><b>Now imagine the following situation:</b></p>\n<p>You can choose between getting some money <b>today</b> or getting a larger amount in <b>12 months</b>.</p>\n<p>We will present <b>five</b> different versions. In each one, tell us which option you would choose if this were a real decision.</p>\n<p><i>Option A:</i> Receive <b>[$X]</b> today<br>\n<i>Option B:</i> Receive a larger amount <b>[$Y]</b> in 12 months (adjusted each round)</p>\n<p>The delayed amount updates based on your previous choices to estimate your indifference point (IP) for waiting.</p>",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<p><b>Now imagine the following situation:</b></p>\n<p>You can choose between getting some money <b>today</b> or getting a larger amount in <b>12 months</b>.</p>\n<p>We will present <b>five</b> different versions. In each one, tell us which option you would choose if this were a real decision.</p>\n<p><i>Option A:</i> Receive <b>[$X]</b> today<br>\n<i>Option B:</i> Receive a larger amount <b>[$Y]</b> in 12 months (adjusted each round)</p>\n<p>The delayed amount updates based on your previous choices to estimate your indifference point (IP) for waiting.</p>",
+        "DefaultChoices": false,
+        "DataExportTag": "Q56",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "<p><b>Now imagine the following situation:</b></p>\n<p>You can choose between getting some money <b>today</b> or getting a larger amount in <b>12 months</b>.</p>\n<p>We will present <b>five</b> different versions. In each one, tell us which option you would choose if this were a real decision.</p>\n<p><i>Option A:</i> Receive <b>[$X]</b> today<br>\n<i>Option B:</i> Receive a larger amount <b>[$Y]</b> in 12 months (adjusted each round)</p>\n<p>The delayed amount updates based on your previous choices to estimate your indifference point (IP) for waiting.</p>",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID56"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID57",
+      "SecondaryAttribute": "Round 1: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 1: Which option would you choose?",
+        "DataExportTag": "Q57",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 1: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 Receive [$X] today"
+          },
+          "2": {
+            "Display": "Option B \u2013 Receive [$Y] in 12 months"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID57"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID58",
+      "SecondaryAttribute": "Round 2: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 2: Which option would you choose?",
+        "DataExportTag": "Q58",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 2: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 Receive [$X] today"
+          },
+          "2": {
+            "Display": "Option B \u2013 Receive [$Y] in 12 months"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID58"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID59",
+      "SecondaryAttribute": "Round 3: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 3: Which option would you choose?",
+        "DataExportTag": "Q59",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 3: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 Receive [$X] today"
+          },
+          "2": {
+            "Display": "Option B \u2013 Receive [$Y] in 12 months"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID59"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID60",
+      "SecondaryAttribute": "Round 4: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 4: Which option would you choose?",
+        "DataExportTag": "Q60",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 4: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 Receive [$X] today"
+          },
+          "2": {
+            "Display": "Option B \u2013 Receive [$Y] in 12 months"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID60"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID61",
+      "SecondaryAttribute": "Round 5: Which option would you choose?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Round 5: Which option would you choose?",
+        "DataExportTag": "Q61",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Round 5: Which option would you choose?",
+        "Choices": {
+          "1": {
+            "Display": "Option A \u2013 Receive [$X] today"
+          },
+          "2": {
+            "Display": "Option B \u2013 Receive [$Y] in 12 months"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1,
+        "QuestionID": "QID61"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID62",
+      "SecondaryAttribute": "Please indicate how much the following statements apply to you.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please indicate how much the following statements apply to you.",
+        "DefaultChoices": false,
+        "DataExportTag": "Q62",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline",
+          "ChoiceColumnWidth": 25,
+          "RepeatHeaders": "none",
+          "WhiteSpace": "OFF",
+          "MobileFirst": true,
+          "Autoscale": {
+            "XScale": {
+              "Name": "hedonic",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Please indicate how much the following statements apply to you.",
+        "Choices": {
+          "1": {
+            "Display": "If I work hard, I will succeed."
+          },
+          "2": {
+            "Display": "I\u2019m my own boss."
+          },
+          "3": {
+            "Display": "Whether at work or in my private life: What I do is mainly determined by others."
+          },
+          "4": {
+            "Display": "Fate often gets in the way of my plans."
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 \u2013 Does not apply at all"
+          },
+          "2": {
+            "Display": "2 \u2013 Applies slightly"
+          },
+          "3": {
+            "Display": "3 \u2013 Applies moderately"
+          },
+          "4": {
+            "Display": "4 \u2013 Applies mostly"
+          },
+          "5": {
+            "Display": "5 \u2013 Fully applies"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 6,
+        "ChoiceDataExportTags": false,
+        "QuestionID": "QID62"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID63",
+      "SecondaryAttribute": "Before today, had you seen, read, or heard anything about how likely your job or occupation is to be automated \u2014 that is, replaced in part or whole by computers, AI, or machines?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Before today, had you seen, read, or heard anything about how likely your job or occupation is to be automated \u2014 that is, replaced in part or whole by computers, AI, or machines?",
+        "DataExportTag": "Q63",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Before today, had you seen, read, or heard anything about how likely your job or occupation is to be automated \u2014 that is, replaced in part or whole by computers, AI, or machines?",
+        "Choices": {
+          "1": {
+            "Display": "Yes"
+          },
+          "2": {
+            "Display": "No"
+          },
+          "3": {
+            "Display": "Not sure"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID63"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID64",
+      "SecondaryAttribute": "How much had you seen, read, or heard about this topic before today?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How much had you seen, read, or heard about this topic before today?",
+        "DataExportTag": "Q64",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "How much had you seen, read, or heard about this topic before today?",
+        "Choices": {
+          "1": {
+            "Display": "A great deal"
+          },
+          "2": {
+            "Display": "Some"
+          },
+          "3": {
+            "Display": "A little"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID64"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID65",
+      "SecondaryAttribute": "Where did you get information about how automatable your job or occupation might be? (Select all that apply)",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Where did you get information about how automatable your job or occupation might be? (Select all that apply)",
+        "DataExportTag": "Q65",
+        "QuestionType": "MC",
+        "Selector": "MAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Where did you get information about how automatable your job or occupation might be? (Select all that apply)",
+        "Choices": {
+          "1": {
+            "Display": "Employer communication (e.g., newsletter, HR updates)"
+          },
+          "2": {
+            "Display": "Government websites or materials"
+          },
+          "3": {
+            "Display": "News media (TV, newspapers, websites)"
+          },
+          "4": {
+            "Display": "Social media (e.g., Facebook, TikTok, LinkedIn)"
+          },
+          "5": {
+            "Display": "Podcasts"
+          },
+          "6": {
+            "Display": "Internet search you did on your own"
+          },
+          "7": {
+            "Display": "Friends or family"
+          },
+          "8": {
+            "Display": "Somewhere else \u2013 please specify"
+          },
+          "9": {
+            "Display": "I don\u2019t remember"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 10,
+        "NextAnswerId": 1,
+        "QuestionID": "QID65"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID66",
+      "SecondaryAttribute": "You selected \u201cSomewhere else \u2013 please specify.\u201d Please describe the source:",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "You selected \u201cSomewhere else \u2013 please specify.\u201d Please describe the source:",
+        "DefaultChoices": false,
+        "DataExportTag": "Q66",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "You selected \u201cSomewhere else \u2013 please specify.\u201d Please describe the source:",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None",
+            "MinChars": "1",
+            "ContentType": null,
+            "ValidDateType": "DateWithFormat",
+            "ValidPhoneType": "ValidUSPhone",
+            "ValidZipType": "ValidUSZip",
+            "ValidNumber": {
+              "Min": "",
+              "Max": "",
+              "NumDecimals": ""
+            }
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID66"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID67",
+      "SecondaryAttribute": "<h2>Automation and Your Job</h2>\n<p>Artificial intelligence (AI) is getting better at doing work people used to do. ...\"\n<!-- (full explanatory content from the previous answer goes here) -->",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<h2>Automation and Your Job</h2>\n<p>Artificial intelligence (AI) is getting better at doing work people used to do. ...\"\n<!-- (full explanatory content from the previous answer goes here) -->",
+        "DefaultChoices": false,
+        "DataExportTag": "Q67",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "<h2>Automation and Your Job</h2>\n<p>Artificial intelligence (AI) is getting better at doing work people used to do. ...\"\n<!-- (full explanatory content from the previous answer goes here) -->",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID67"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID68",
+      "SecondaryAttribute": "According to the information provided, what kind of task is easiest for AI to automate?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "According to the information provided, what kind of task is easiest for AI to automate?",
+        "DataExportTag": "Q68",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "According to the information provided, what kind of task is easiest for AI to automate?",
+        "Choices": {
+          "1": {
+            "Display": "Tasks that require advanced programming skills and high-level technical expertise"
+          },
+          "2": {
+            "Display": "Tasks that depend on empathy and social connection"
+          },
+          "3": {
+            "Display": "Tasks that are part of complex computer simulations and advanced research"
+          },
+          "4": {
+            "Display": "Tasks that are routine, clearly defined, and follow repeated patterns"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 1,
+        "QuestionID": "QID68"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID69",
+      "SecondaryAttribute": "Imagine every worker in the country standing on one long line, sorted by how likely their job is to be automated. Where would you place <b>your</b> job on that 0-100 line right now?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Imagine every worker in the country standing on one long line, sorted by how likely their job is to be automated. Where would you place <b>your</b> job on that 0-100 line right now?",
+        "DefaultChoices": false,
+        "DataExportTag": "Q69",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Imagine every worker in the country standing on one long line, sorted by how likely their job is to be automated. Where would you place <b>your</b> job on that 0-100 line right now?",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None",
+            "MinChars": "1",
+            "ContentType": null,
+            "ValidDateType": "DateWithFormat",
+            "ValidPhoneType": "ValidUSPhone",
+            "ValidZipType": "ValidUSZip",
+            "ValidNumber": {
+              "Min": "",
+              "Max": "",
+              "NumDecimals": ""
+            }
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID69"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID70",
+      "SecondaryAttribute": "Thinking about the spot you just placed on the line, about how many positions higher or lower do you believe it might be from where experts would put your job \u2014 right now?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thinking about the spot you just placed on the line, about how many positions higher or lower do you believe it might be from where experts would put your job \u2014 right now?",
+        "DataExportTag": "Q70",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Thinking about the spot you just placed on the line, about how many positions higher or lower do you believe it might be from where experts would put your job \u2014 right now?",
+        "Choices": {
+          "1": {
+            "Display": "No more than 1 spot higher or lower"
+          },
+          "2": {
+            "Display": "Within 5 spots higher or lower"
+          },
+          "3": {
+            "Display": "Within 10 spots higher or lower"
+          },
+          "4": {
+            "Display": "Within 15 spots higher or lower"
+          },
+          "5": {
+            "Display": "Within 20 spots higher or lower"
+          },
+          "6": {
+            "Display": "Within 30 spots higher or lower"
+          },
+          "7": {
+            "Display": "Within 40 spots higher or lower"
+          },
+          "8": {
+            "Display": "More than 40 spots higher or lower"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 9,
+        "NextAnswerId": 1,
+        "QuestionID": "QID70"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID71",
+      "SecondaryAttribute": "<p><b>Now let\u2019s compare your view with what experts think.</b> ...\"\n<!-- keep or expand as needed -->",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "<p><b>Now let\u2019s compare your view with what experts think.</b> ...\"\n<!-- keep or expand as needed -->",
+        "DefaultChoices": false,
+        "DataExportTag": "Q71",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "<p><b>Now let\u2019s compare your view with what experts think.</b> ...\"\n<!-- keep or expand as needed -->",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "QuestionID": "QID71"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID72",
+      "SecondaryAttribute": "According to the experts\u2019 estimate, how many people would be standing in front of you \u2014 with lower automation risk than you? (Enter a number from 0 to 99):",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "According to the experts\u2019 estimate, how many people would be standing in front of you \u2014 with lower automation risk than you? (Enter a number from 0 to 99):",
+        "DefaultChoices": false,
+        "DataExportTag": "Q72",
+        "QuestionType": "TE",
+        "Selector": "SL",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "According to the experts\u2019 estimate, how many people would be standing in front of you \u2014 with lower automation risk than you? (Enter a number from 0 to 99):",
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "ON",
+            "Type": "None",
+            "MinChars": "1",
+            "ContentType": null,
+            "ValidDateType": "DateWithFormat",
+            "ValidPhoneType": "ValidUSPhone",
+            "ValidZipType": "ValidUSZip",
+            "ValidNumber": {
+              "Min": "",
+              "Max": "",
+              "NumDecimals": ""
+            }
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        },
+        "QuestionID": "QID72"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID73",
+      "SecondaryAttribute": "To what extent do you think the Oxford researchers are a trustworthy source of information about job automation risk?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "To what extent do you think the Oxford researchers are a trustworthy source of information about job automation risk?",
+        "DataExportTag": "Q73",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "To what extent do you think the Oxford researchers are a trustworthy source of information about job automation risk?",
+        "Choices": {
+          "1": {
+            "Display": "Not at all trustworthy"
+          },
+          "2": {
+            "Display": "Slightly trustworthy"
+          },
+          "3": {
+            "Display": "Moderately trustworthy"
+          },
+          "4": {
+            "Display": "Very trustworthy"
+          },
+          "5": {
+            "Display": "Extremely trustworthy"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID73"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID74",
+      "SecondaryAttribute": "The information you just read provided a risk score for your occupation. Compared to your original view, do you now feel your job is at higher or lower risk of automation?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "The information you just read provided a risk score for your occupation. Compared to your original view, do you now feel your job is at higher or lower risk of automation?",
+        "DataExportTag": "Q74",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "Autoscale": {
+            "YScale": {
+              "Name": "agreeDisagree",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "The information you just read provided a risk score for your occupation. Compared to your original view, do you now feel your job is at higher or lower risk of automation?",
+        "Choices": {
+          "1": {
+            "Display": "Much lower than I originally thought"
+          },
+          "2": {
+            "Display": "A little lower than I originally thought"
+          },
+          "3": {
+            "Display": "About the same as I originally thought"
+          },
+          "4": {
+            "Display": "A little higher than I originally thought"
+          },
+          "5": {
+            "Display": "Much higher than I originally thought"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID74"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID75",
+      "SecondaryAttribute": "How much do you agree or disagree with the following statements about your job and automation?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How much do you agree or disagree with the following statements about your job and automation?",
+        "DefaultChoices": false,
+        "DataExportTag": "Q75",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline",
+          "ChoiceColumnWidth": 25,
+          "RepeatHeaders": "none",
+          "WhiteSpace": "OFF",
+          "MobileFirst": true,
+          "Autoscale": {
+            "XScale": {
+              "Name": "hedonic",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "How much do you agree or disagree with the following statements about your job and automation?",
+        "Choices": {
+          "1": {
+            "Display": "My job is likely to be automated in the next 5 years."
+          },
+          "2": {
+            "Display": "My job is likely to be automated in the next 10 years."
+          },
+          "3": {
+            "Display": "I am concerned about losing my job to automation or AI."
+          },
+          "4": {
+            "Display": "I feel secure that my occupation is safe from automation."
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 \u2013 Strongly disagree"
+          },
+          "2": {
+            "Display": "2 \u2013 Disagree"
+          },
+          "3": {
+            "Display": "3 \u2013 Somewhat disagree"
+          },
+          "4": {
+            "Display": "4 \u2013 Neither agree nor disagree"
+          },
+          "5": {
+            "Display": "5 \u2013 Somewhat agree"
+          },
+          "6": {
+            "Display": "6 \u2013 Agree"
+          },
+          "7": {
+            "Display": "7 \u2013 Strongly agree"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 8,
+        "ChoiceDataExportTags": false,
+        "QuestionID": "QID75"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID76",
+      "SecondaryAttribute": "To what extent do you believe that advances in AI will have the following impacts on your career and job prospects?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "To what extent do you believe that advances in AI will have the following impacts on your career and job prospects?",
+        "DefaultChoices": false,
+        "DataExportTag": "Q76",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline",
+          "ChoiceColumnWidth": 25,
+          "RepeatHeaders": "none",
+          "WhiteSpace": "OFF",
+          "MobileFirst": true,
+          "Autoscale": {
+            "XScale": {
+              "Name": "hedonic",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "To what extent do you believe that advances in AI will have the following impacts on your career and job prospects?",
+        "Choices": {
+          "1": {
+            "Display": "Reduced job opportunities: AI will lead to fewer available jobs for me, making it harder to find a job."
+          },
+          "2": {
+            "Display": "Lower salary and compensation: AI will cause a decline in my future wages and benefits in my field."
+          },
+          "3": {
+            "Display": "Decreased job stability and quality: AI will increase my job insecurity, lead to poorer work conditions, or shift my employment toward temporary/gig work."
+          },
+          "4": {
+            "Display": "Increased productivity and efficiency: AI will complement my skills and boost my overall efficiency."
+          },
+          "5": {
+            "Display": "New jobs: AI-driven innovation will spur economic growth and create new job opportunities for me."
+          },
+          "6": {
+            "Display": "Enhanced job satisfaction: AI\u2019s automation of routine tasks will free up my time for creative and strategic work, leading to greater job satisfaction."
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 \u2013 Definitely False"
+          },
+          "2": {
+            "Display": "2 \u2013 Probably False"
+          },
+          "3": {
+            "Display": "3 \u2013 Unsure"
+          },
+          "4": {
+            "Display": "4 \u2013 Probably True"
+          },
+          "5": {
+            "Display": "5 \u2013 Definitely True"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 7,
+        "NextAnswerId": 6,
+        "ChoiceDataExportTags": false,
+        "QuestionID": "QID76"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID77",
+      "SecondaryAttribute": "To what extent do you support or oppose the following policy responses to address AI-driven automation's workforce impact?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "To what extent do you support or oppose the following policy responses to address AI-driven automation's workforce impact?",
+        "DefaultChoices": false,
+        "DataExportTag": "Q77",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline",
+          "ChoiceColumnWidth": 25,
+          "RepeatHeaders": "none",
+          "WhiteSpace": "OFF",
+          "MobileFirst": true,
+          "Autoscale": {
+            "XScale": {
+              "Name": "hedonic",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "To what extent do you support or oppose the following policy responses to address AI-driven automation's workforce impact?",
+        "Choices": {
+          "1": {
+            "Display": "Expanding unemployment benefits and income subsidies."
+          },
+          "2": {
+            "Display": "Introducing stricter regulations on AI deployment, such as requiring companies to undergo ethical AI reviews."
+          },
+          "3": {
+            "Display": "Funding government or private-sector retraining programs to help workers transition to new careers."
+          },
+          "4": {
+            "Display": "Strengthening labor protections, such as supporting unionization efforts in AI-exposed industries."
+          },
+          "5": {
+            "Display": "Limiting the number of jobs that AI can automate within companies to protect human employment."
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 \u2013 Strongly Oppose"
+          },
+          "2": {
+            "Display": "2 \u2013 Oppose"
+          },
+          "3": {
+            "Display": "3 \u2013 Slightly Oppose"
+          },
+          "4": {
+            "Display": "4 \u2013 Neutral (Neither Oppose Nor Support)"
+          },
+          "5": {
+            "Display": "5 \u2013 Slightly Support"
+          },
+          "6": {
+            "Display": "6 \u2013 Support"
+          },
+          "7": {
+            "Display": "7 \u2013 Strongly Support"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "GradingData": [],
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 8,
+        "ChoiceDataExportTags": false,
+        "QuestionID": "QID77"
+      }
+    },
+    {
+      "SurveyID": "SV_6g1bkEcLPtkqrt4",
+      "Element": "STAT",
+      "PrimaryAttribute": "Survey Statistics",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "MobileCompatible": true,
+        "ID": "Survey Statistics"
+      }
+    }
+  ]
+}

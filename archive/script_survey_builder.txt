@@ -1,0 +1,770 @@
+# build_all_surveys.py
+# ---------------------------------------------------------------------------
+# Creates five Qualtrics QSF files in one run.
+# Requires qsf_generator.py  (renamed from Module_Qualtrics_Builder_py.txt)
+# ---------------------------------------------------------------------------
+
+from qsf_generator import QSFGenerator
+
+
+# ────────────────────────────────────────────────────────────────────────────
+# SURVEY 1 • Political Attitudes
+# ────────────────────────────────────────────────────────────────────────────
+def build_political_attitudes() -> None:
+    survey = QSFGenerator(
+        survey_name="Political Attitudes Survey",
+        survey_owner_id="UR_yourUserID",    # ← replace with your Qualtrics user ID
+        survey_brand_id="yourbrand",        # ← replace with your brand sub-domain
+        creator_id="UR_yourUserID"
+    )
+
+    # Party identification
+    survey.add_mc_question(
+        "Generally speaking, do you usually think of yourself as a Democrat, "
+        "a Republican, an independent, or what?",
+        ["Democrat", "Republican", "Independent", "Other party (please specify)"]
+    )
+
+    # Strength of partisan identity
+    survey.add_mc_question(
+        "Would you call yourself a strong Democrat/Republican or a not very "
+        "strong Democrat/Republican?",
+        ["Strong", "Not very strong"]
+    )
+
+    # Leaners
+    survey.add_mc_question(
+        "Do you think of yourself as closer to the Republican Party or to the "
+        "Democratic Party?",
+        ["Closer to Republican", "Neither", "Closer to Democratic"]
+    )
+
+    # Ideology
+    survey.add_mc_question(
+        "When it comes to politics, do you usually think of yourself as…",
+        [
+            "Extremely Liberal", "Liberal", "Slightly Liberal",
+            "Moderate, Middle of the Road",
+            "Slightly Conservative", "Conservative", "Extremely Conservative"
+        ]
+    )
+
+    # 2024 preference
+    survey.add_mc_question(
+        "Thinking about the 2024 U.S. Presidential election, which candidate "
+        "did you support or prefer?",
+        [
+            "Donald Trump", "Kamala Harris", "Someone else",
+            "I did not support or prefer any particular candidate"
+        ]
+    )
+
+    # 2020 preference
+    survey.add_mc_question(
+        "Thinking about the 2020 U.S. Presidential election, which candidate "
+        "did you support or prefer?",
+        [
+            "Donald Trump", "Joe Biden", "Someone else",
+            "I did not support or prefer any particular candidate",
+            "I do not remember"
+        ]
+    )
+
+    # Immigration policy impact
+    survey.add_mc_question(
+        "Were you or someone close to you negatively affected by one of "
+        "President Donald Trump's immigration policies during his first term, "
+        "from 2017 to 2021?",
+        [
+            "Yes, I was personally affected.",
+            "Yes, someone close to me was affected.",
+            "Yes, both I and someone close to me were affected.",
+            "No, neither I nor anyone close to me was affected."
+        ]
+    )
+
+    # Anxiety–threat trait (matrix 4×7)
+    survey.add_matrix_question(
+        "Here are characteristics that may or may not apply to you. Please "
+        "indicate the extent to which you agree or disagree with each "
+        "statement.",
+        [
+            "I see myself as anxious, easily upset",
+            "I feel threatened easily.",
+            "I worry about things.",
+            "I am afraid of many things."
+        ],
+        [
+            "Strongly disagree", "Disagree", "Somewhat Disagree",
+            "Neither agree nor disagree", "Somewhat Agree", "Agree",
+            "Strongly Agree"
+        ]
+    )
+
+    # Job-loss worry
+    likert5_worry = [
+        "Extremely worried", "Very worried", "Moderately worried",
+        "A little worried", "Not at all worried"
+    ]
+    survey.add_mc_question(
+        "How worried are you about losing your job in the near future?",
+        likert5_worry
+    )
+
+    # Current financial worry
+    survey.add_mc_question(
+        "So far as you and your family are concerned, how worried are you "
+        "about your current financial situation?",
+        likert5_worry
+    )
+
+    # Economic hopefulness
+    survey.add_mc_question(
+        "Thinking about your personal economic being, how hopeful do you feel?",
+        [
+            "Extremely hopeful", "Very hopeful", "Moderately hopeful",
+            "A little hopeful", "Not at all hopeful"
+        ]
+    )
+
+    # Probability comprehension items (text entry)
+    survey.add_te_question(
+        "Imagine that we roll a fair, six-sided die 1,000 times. Out of 1,000 "
+        "rolls, how many times would the die come up even (2, 4, or 6)?"
+    )
+    survey.add_te_question(
+        "In the BIG BUCKS LOTTERY, the chance of winning a $10.00 prize is 1%. "
+        "If 1,000 people each buy a single ticket, how many people do you "
+        "think would win a $10.00 prize?"
+    )
+    survey.add_te_question(
+        "In the ACME PUBLISHING SWEEPSTAKES, the chance of winning a car is "
+        "1 in 1,000. What percentage of tickets win a car?"
+    )
+
+    # Immigration-impact worry (matrix 4×5)
+    survey.add_matrix_question(
+        "Now, please indicate how much you worry, if at all, about the impact "
+        "of the number of immigrants in America on each of the following:",
+        ["Crime rates", "National economy",
+         "Social benefits and services", "American culture"],
+        [
+            "Not at all worried", "A little worried", "Moderately worried",
+            "Very worried", "Extremely worried"
+        ]
+    )
+
+    # Anti-White discrimination perception
+    survey.add_mc_question(
+        "How much do you agree that discrimination against Whites has become "
+        "as big a problem as discrimination against racial minorities?",
+        [
+            "Strongly agree", "Agree", "Somewhat agree",
+            "Neither agree nor disagree", "Somewhat disagree",
+            "Disagree", "Strongly disagree"
+        ]
+    )
+
+    # Export
+    with open("political_attitudes_survey.qsf", "w", encoding="utf-8") as f:
+        f.write(survey.get_qsf_json(indent=2))
+    print("✓ political_attitudes_survey.qsf")
+
+
+# ────────────────────────────────────────────────────────────────────────────
+# SURVEY 2 • Occupation & Immigration Perceptions (Q17–Q28)
+# ────────────────────────────────────────────────────────────────────────────
+def build_occupation_immigration() -> None:
+    survey = QSFGenerator(
+        survey_name="Occupation & Immigration Perceptions Survey",
+        survey_owner_id="UR_me",
+        survey_brand_id="myuni",
+        creator_id="UR_me"
+    )
+
+    # Force numbering to start at Q17
+    survey.question_id_counter = 16
+
+    # Q17 Broad occupation
+    survey.add_mc_question(
+        "Which of the following best describes your occupation? (Select one)",
+        [
+            "Management Occupations (11-0000)",
+            "Business and Financial Operations Occupations (13-0000)",
+            "Computer and Mathematical Occupations (15-0000)",
+            "Architecture and Engineering Occupations (17-0000)",
+            "Life, Physical, and Social Science Occupations (19-0000)",
+            "Community and Social Service Occupations (21-0000)",
+            "Legal Occupations (23-0000)",
+            "Education, Training, and Library Occupations (25-0000)",
+            "Arts, Design, Entertainment, Sports, and Media Occupations (27-0000)",
+            "Healthcare Practitioners and Technical Occupations (29-0000)",
+            "Protective Service Occupations (33-0000)",
+            "Food Preparation and Serving Related Occupations (35-0000)",
+            "Building and Grounds Cleaning and Maintenance Occupations (37-0000)",
+            "Personal Care and Service Occupations (39-0000)",
+            "Sales and Related Occupations (41-0000)",
+            "Office and Administrative Support Occupations (43-0000)",
+            "Farming, Fishing, and Forestry Occupations (45-0000)",
+            "Construction and Extraction Occupations (47-0000)",
+            "Installation, Maintenance, and Repair Occupations (49-0000)",
+            "Production Occupations (51-0000)",
+            "Transportation and Material Moving Occupations (53-0000)",
+            "Other (please specify)"
+        ]
+    )
+
+    # Q18 Specific field
+    survey.add_mc_question(
+        "What best describes your specific field? (Select one)",
+        [
+            "Computer and Information Research Scientists (15-1111)",
+            "Computer Systems Analysts (15-1121)",
+            "Information Security Analysts (15-1122)",
+            "Software Developers, Applications (15-1132)",
+            "Software Developers, Systems Software (15-1133)",
+            "Web Developers (15-1134)",
+            "Database Administrators (15-1141)",
+            "Network and Computer Systems Administrators (15-1142)",
+            "Computer Network Architects (15-1143)",
+            "Computer Programmers (15-1131)",
+            "Other (please specify)"
+        ]
+    )
+
+    # Q19 Specific role
+    survey.add_mc_question(
+        "What is your specific job role? (Select one)",
+        [
+            "Mobile App Developer", "Full-Stack Developer", "Back-End Developer",
+            "Front-End Developer", "Embedded Systems Developer",
+            "Game Developer", "Enterprise Software Developer",
+            "Cloud Computing Developer", "AI/Machine Learning Engineer",
+            "Other (please specify)"
+        ]
+    )
+
+    # Q20 Attention check
+    survey.add_mc_question(
+        "So that we know you are paying attention, please ignore the question "
+        "on the screen and select the option “Often”.\n\nHow often do you dine out?",
+        ["Never", "Hardly ever", "Sometimes", "Often", "Very often"]
+    )
+
+    # Q21 / Q22 Immigration difficulty
+    extent = ["Not at all.", "Slightly.", "Moderately.", "Considerably.", "Extremely."]
+    survey.add_mc_question(
+        "To what extent, if at all, do you believe that the current number of "
+        "immigrants in the country makes it harder for people already in the "
+        "United States to find or keep a job?",
+        extent
+    )
+    survey.add_mc_question(
+        "To what extent, if at all, do you believe that the current number of "
+        "immigrants in the country makes it harder for you personally to find "
+        "or keep a job?",
+        extent
+    )
+
+    # Q23–Q26 numeric perception (%)
+    survey.add_te_question(
+        "What percentage of the U.S. workforce consists of immigrants? (open %)",
+        selector="SL"
+    )
+    survey.add_te_question(
+        "What percentage of your state's workforce consists of immigrants? (open %)",
+        selector="SL"
+    )
+    survey.add_te_question(
+        "What percentage of the workforce in Computer and Mathematical Occupations "
+        "in the country consists of immigrants? (open %)",
+        selector="SL"
+    )
+    survey.add_te_question(
+        "What percentage of Software Developers, Applications in the country consist "
+        "of immigrants? (open %)",
+        selector="SL"
+    )
+
+    # Q27 Sociotropic descriptive text
+    survey.add_db_question(
+        "<b>Understanding Our Workforce</b><br>"
+        "The number of immigrants in the workforce is a common worry among people "
+        "in the country.<br><br>"
+        "Most Americans, including Republicans and Democrats, believe that having "
+        "correct and accurate information is important to making sound judgments "
+        "and effective policy opinions. Knowing the facts helps us all, and we are "
+        "committed to giving you the correct information.<br><br>"
+        "To help you get an accurate picture, here is what official <b>2025</b> data "
+        "from the nonpartisan U.S. Census Bureau indicates:<br>"
+        "• Immigrants make up <i>X%</i> of all workers in the country.<br>"
+        "• Immigrants make up <i>X%</i> of all workers in your state."
+    )
+
+    # Q28 Comparison block (placeholder for dynamic chart)
+    survey.add_db_question(
+        "Now, we want you to see the differences between what <b>you believe</b> "
+        "about the number of immigrants in the workforce and the U.S. Census "
+        "Bureau’s figures.<br><br>"
+        "You said that <i>XX%</i> of the U.S. workforce consists of immigrants.<br>"
+        "Yet, according to the U.S. Census Bureau, <i>XX%</i> of the U.S. "
+        "workforce consists of immigrants.<br><br>"
+        "<b>Comparative bar graph:</b><br>{Dynamic Bar Chart}<br><br>"
+        "You said that <i>XX%</i> of your state's workforce consists of immigrants.<br>"
+        "Yet according to the U.S. Census Bureau, <i>XX%</i> of your state's "
+        "workforce consists of immigrants.<br><br>"
+        "<b>Comparative bar graph:</b><br>{Dynamic Bar Chart}<br><br>"
+        "<i>Source: U.S. Census Bureau (2025 American Community Survey)</i>"
+    )
+
+    # Export
+    with open("occupation_immigration_survey.qsf", "w", encoding="utf-8") as f:
+        f.write(survey.get_qsf_json(indent=2))
+    print("✓ occupation_immigration_survey.qsf")
+
+
+# ────────────────────────────────────────────────────────────────────────────
+# SURVEY 3 • Immigration & Workforce (Q29–Q47)
+# ────────────────────────────────────────────────────────────────────────────
+def build_immigration_workforce() -> None:
+    survey = QSFGenerator(
+        survey_name="Immigration Workforce Perceptions",
+        survey_owner_id="UR_me",
+        survey_brand_id="myuni",
+        creator_id="UR_me"
+    )
+
+    # Start at Q29
+    survey.question_id_counter = 28
+
+    # Q29–Q32 open-ended %
+    survey.add_te_question("What percentage of the U.S. workforce consists of immigrants? (open %)")
+    survey.add_te_question("What percentage of [Respondent’s State]’s workforce consists of immigrants? (open %)")
+    survey.add_te_question("What percentage of the workforce in Computer and Mathematical Occupations in the country consists of immigrants? (open %)")
+    survey.add_te_question("What percentage of Software Developers, Applications in the country consist of immigrants? (open %)")
+
+    # Q33 accuracy perception
+    survey.add_mc_question(
+        "Did the U.S. Census Bureau's percentages of immigrants in the workforce match your initial perceptions?",
+        [
+            "Yes, they were about the same.",
+            "No, the percentages were lower than I thought.",
+            "No, the percentages were higher than I thought.",
+            "I am not sure."
+        ]
+    )
+
+    # Q34 trust
+    survey.add_mc_question(
+        "How much do you believe the cited source (U.S. Census Bureau) is trustworthy?",
+        [
+            "Extremely trustworthy", "Very trustworthy",
+            "Moderately trustworthy", "A little trustworthy",
+            "Not at all trustworthy"
+        ]
+    )
+
+    # Q35–Q37 worry / hope
+    likert5 = ["Extremely worried", "Very worried", "Moderately worried", "A little worried", "Not at all worried"]
+    survey.add_mc_question("How worried are you about losing your job in the near future?", likert5)
+    survey.add_mc_question("So far as you and your family are concerned, how worried are you about your current financial situation?", likert5)
+    survey.add_mc_question(
+        "Thinking about your personal economic being, how hopeful do you feel?",
+        ["Extremely hopeful", "Very hopeful", "Moderately hopeful", "A little hopeful", "Not at all hopeful"]
+    )
+
+    # Q38 / Q39 immigration difficulty (same scale as earlier)
+    five_pt = ["1. Not at all.", "2. Slightly.", "3. Moderately.", "4. Considerably.", "5. Extremely."]
+    survey.add_mc_question(
+        "To what extent, if at all, do you believe that the current number of immigrants in the country makes it harder for people already in the United States to find or keep a job?",
+        five_pt
+    )
+    survey.add_mc_question(
+        "To what extent, if at all, do you believe that the current number of immigrants in the country makes it harder for you personally to find or keep a job?",
+        five_pt
+    )
+
+    # Q40 / Q41 economy good–bad
+    survey.add_mc_question(
+        "Overall, do you think the number of immigrants currently living in the United States is good or bad for the nation’s economy?",
+        ["Good", "Neither good nor bad", "Bad"]
+    )
+    survey.add_mc_question(
+        "How [bad/good] do you think the number of immigrants currently living in the United States is for the nation’s economy?",
+        ["Extremely [bad/good]", "Very [bad/good]", "Slightly [bad/good]"]
+    )
+
+    # Q42 / Q43 satisfaction
+    survey.add_mc_question(
+        "Are you satisfied or dissatisfied with the level of immigration today?",
+        ["Satisfied", "Neither satisfied nor dissatisfied", "Dissatisfied"]
+    )
+    survey.add_mc_question(
+        "How [satisfied/dissatisfied] are you with the level of immigration today?",
+        ["Very [satisfied/dissatisfied]", "Somewhat [satisfied/dissatisfied]", "A little [satisfied/dissatisfied]"]
+    )
+
+    # Q44 / Q45 comfort with immigrant colleague
+    survey.add_mc_question(
+        "Would you feel comfortable or uncomfortable having an immigrant as a work colleague?",
+        ["Comfortable", "Neither comfortable nor uncomfortable", "Uncomfortable"]
+    )
+    survey.add_mc_question(
+        "How [comfortable/uncomfortable] would you be having an immigrant as a work colleague?",
+        ["Very [comfortable/uncomfortable]", "Somewhat [comfortable/uncomfortable]", "A little [comfortable/uncomfortable]"]
+    )
+
+    # Q46 policy matrix
+    survey.add_matrix_question(
+        "Now, please indicate to what extent you agree or disagree with each of the following statements.",
+        [
+            "The government should adopt a guest worker program that allows unauthorized immigrants to remain in the United States to work, but only for a limited amount of time.",
+            "All unauthorized immigrants living in the United States should be given a chance to keep their jobs and eventually apply for legal status.",
+            "The government should provide a path to citizenship for unauthorized immigrants who obey the law, pay a fine, are up to date on their taxes, and pass security checks",
+            "Immigrants should have the same rights to social benefits and services as citizens immediately upon arrival.",
+            "Federal spending on financial assistance to immigrants should be increased."
+        ],
+        [
+            "Strongly Agree", "Agree", "Somewhat Agree",
+            "Neither agree nor disagree",
+            "Somewhat Disagree", "Disagree", "Strongly Disagree"
+        ]
+    )
+
+    # Q47 feeling thermometer
+    survey.add_te_question(
+        "I'd like to get your feelings toward immigrants in America. Using a 0–100 feeling "
+        "thermometer where 50 = neutral, what score would you give?", selector="SL"
+    )
+
+    # Export
+    with open("immigration_survey.qsf", "w", encoding="utf-8") as f:
+        f.write(survey.get_qsf_json(indent=2))
+    print("✓ immigration_survey.qsf")
+
+
+# ────────────────────────────────────────────────────────────────────────────
+# SURVEY 4 • Automation Risk
+# ────────────────────────────────────────────────────────────────────────────
+def build_automation_risk() -> None:
+    survey = QSFGenerator(
+        survey_name="Automation Risk Survey",
+        survey_owner_id="UR_me",
+        survey_brand_id="myuni",
+        creator_id="UR_me"
+    )
+
+    # Start at Q48
+    survey.question_id_counter = 47
+
+    # Risk-taking slider (text entry 0-10)
+    survey.add_te_question(
+        "How willing are you to take risks in general? "
+        "(0 = Completely unwilling, 10 = Very willing)<br>"
+        "<b>Please enter a number from 0 to 10:</b>"
+    )
+
+    # CE task introduction
+    survey.add_db_question(
+        "<p><b>Now please imagine the following situation:</b></p>"
+        "<p>You can choose between a <b>sure payment</b> and a <b>draw</b> with a "
+        "50 % chance of receiving <b>[$X]</b> and a 50 % chance of receiving nothing.</p>"
+        "<p>We will present <b>five</b> different versions of this situation. In each one, "
+        "tell us which option you would choose if this were a real decision.</p>"
+        "<p><i>Option A:</i> 50 % chance to receive <b>[$X]</b>, 50 % chance of nothing<br>"
+        "<i>Option B:</i> A sure payment amount (adjusted each round)</p>"
+        "<p>The sure payment updates based on your previous choices to estimate your certainty equivalent (CE).</p>"
+    )
+
+    # Five CE rounds Q50–Q54
+    for rnd in range(1, 6):
+        survey.add_mc_question(
+            f"Round {rnd}: Which option would you choose?",
+            [
+                "Option A – 50 % chance to receive [$X], 50 % chance of nothing",
+                "Option B – A sure payment of [$Y]"
+            ]
+        )
+
+    # Time-preference slider (Q55)
+    survey.add_te_question(
+        "How willing are you to give up some income today in order to receive more income in 12 months? "
+        "(0 = Completely unwilling, 10 = Very willing)<br>"
+        "<b>Please enter a number from 0 to 10:</b>"
+    )
+
+    # IP task intro (Q56)
+    survey.add_db_question(
+        "<p><b>Now imagine the following situation:</b></p>"
+        "<p>You can choose between getting some money <b>today</b> or getting a larger amount in "
+        "<b>12 months</b>.</p>"
+        "<p>We will present <b>five</b> different versions. In each one, tell us which option you "
+        "would choose if this were a real decision.</p>"
+        "<p><i>Option A:</i> Receive <b>[$X]</b> today<br>"
+        "<i>Option B:</i> Receive a larger amount <b>[$Y]</b> in 12 months (adjusted each round)</p>"
+        "<p>The delayed amount updates based on your previous choices to estimate your indifference point (IP) for waiting.</p>"
+    )
+
+    # Five IP rounds Q57–Q61
+    for rnd in range(1, 6):
+        survey.add_mc_question(
+            f"Round {rnd}: Which option would you choose?",
+            [
+                "Option A – Receive [$X] today",
+                "Option B – Receive [$Y] in 12 months"
+            ]
+        )
+
+    # Locus of control (matrix Q62)
+    survey.add_matrix_question(
+        "Please indicate how much the following statements apply to you.",
+        [
+            "If I work hard, I will succeed.",
+            "I’m my own boss.",
+            "Whether at work or in my private life: What I do is mainly determined by others.",
+            "Fate often gets in the way of my plans."
+        ],
+        [
+            "1 – Does not apply at all", "2 – Applies slightly",
+            "3 – Applies moderately", "4 – Applies mostly",
+            "5 – Fully applies"
+        ]
+    )
+
+    # Information-source items Q63–Q66
+    survey.add_mc_question(
+        "Before today, had you seen, read, or heard anything about how likely your job or occupation is to be automated — that is, replaced in part or whole by computers, AI, or machines?",
+        ["Yes", "No", "Not sure"]
+    )
+    survey.add_mc_question(
+        "How much had you seen, read, or heard about this topic before today?",
+        ["A great deal", "Some", "A little"]
+    )
+    survey.add_mc_question(
+        "Where did you get information about how automatable your job or occupation might be? (Select all that apply)",
+        [
+            "Employer communication (e.g., newsletter, HR updates)",
+            "Government websites or materials",
+            "News media (TV, newspapers, websites)",
+            "Social media (e.g., Facebook, TikTok, LinkedIn)",
+            "Podcasts",
+            "Internet search you did on your own",
+            "Friends or family",
+            "Somewhere else – please specify",
+            "I don’t remember"
+        ],
+        selector="MAVR"
+    )
+    survey.add_te_question(
+        "You selected “Somewhere else – please specify.” Please describe the source:"
+    )
+
+    # Treatment content block (Q67)
+    survey.add_db_question(
+        "<h2>Automation and Your Job</h2>"
+        "<p>Artificial intelligence (AI) is getting better at doing work people used to do. …</p>"
+    )
+
+    # Knowledge check (Q68)
+    survey.add_mc_question(
+        "According to the information provided, what kind of task is easiest for AI to automate?",
+        [
+            "Tasks that require advanced programming skills and high-level technical expertise",
+            "Tasks that depend on empathy and social connection",
+            "Tasks that are part of complex computer simulations and advanced research",
+            "Tasks that are routine, clearly defined, and follow repeated patterns"
+        ]
+    )
+
+    # Self-placement 0-100 (Q69)
+    survey.add_te_question(
+        "Imagine every worker in the country standing on one long line, sorted by how likely their job is to be automated. "
+        "Where would you place <b>your</b> job on that 0-100 line right now?"
+    )
+
+    # Perceived gap (Q70)
+    survey.add_mc_question(
+        "Thinking about the spot you just placed on the line, about how many positions higher or lower do you believe it might be from where experts would put your job — right now?",
+        [
+            "No more than 1 spot higher or lower",
+            "Within 5 spots higher or lower",
+            "Within 10 spots higher or lower",
+            "Within 15 spots higher or lower",
+            "Within 20 spots higher or lower",
+            "Within 30 spots higher or lower",
+            "Within 40 spots higher or lower",
+            "More than 40 spots higher or lower"
+        ]
+    )
+
+    # Expert comparison block (Q71)
+    survey.add_db_question(
+        "<p><b>Now let’s compare your view with what experts think.</b> …</p>"
+    )
+
+    # Numeric comprehension (Q72)
+    survey.add_te_question(
+        "According to the experts’ estimate, how many people would be standing in front of you — with lower automation risk than you? "
+        "(Enter a number from 0 to 99):"
+    )
+
+    # Trust in researchers (Q73)
+    survey.add_mc_question(
+        "To what extent do you think the Oxford researchers are a trustworthy source of information about job automation risk?",
+        [
+            "Not at all trustworthy", "Slightly trustworthy",
+            "Moderately trustworthy", "Very trustworthy",
+            "Extremely trustworthy"
+        ]
+    )
+
+    # Revised self-assessment (Q74)
+    survey.add_mc_question(
+        "The information you just read provided a risk score for your occupation. Compared to your original view, do you now feel your job is at higher or lower risk of automation?",
+        [
+            "Much lower than I originally thought",
+            "A little lower than I originally thought",
+            "About the same as I originally thought",
+            "A little higher than I originally thought",
+            "Much higher than I originally thought"
+        ]
+    )
+
+    # Automation belief statements (matrix Q75)
+    survey.add_matrix_question(
+        "How much do you agree or disagree with the following statements about your job and automation?",
+        [
+            "My job is likely to be automated in the next 5 years.",
+            "My job is likely to be automated in the next 10 years.",
+            "I am concerned about losing my job to automation or AI.",
+            "I feel secure that my occupation is safe from automation."
+        ],
+        [
+            "1 – Strongly disagree", "2 – Disagree", "3 – Somewhat disagree",
+            "4 – Neither agree nor disagree",
+            "5 – Somewhat agree", "6 – Agree", "7 – Strongly agree"
+        ]
+    )
+
+    # Expected AI impacts (matrix Q76)
+    survey.add_matrix_question(
+        "To what extent do you believe that advances in AI will have the following impacts on your career and job prospects?",
+        [
+            "Reduced job opportunities: AI will lead to fewer available jobs for me, making it harder to find a job.",
+            "Lower salary and compensation: AI will cause a decline in my future wages and benefits in my field.",
+            "Decreased job stability and quality: AI will increase my job insecurity, lead to poorer work conditions, or shift my employment toward temporary/gig work.",
+            "Increased productivity and efficiency: AI will complement my skills and boost my overall efficiency.",
+            "New jobs: AI-driven innovation will spur economic growth and create new job opportunities for me.",
+            "Enhanced job satisfaction: AI’s automation of routine tasks will free up my time for creative and strategic work, leading to greater job satisfaction."
+        ],
+        ["1 – Definitely False", "2 – Probably False", "3 – Unsure", "4 – Probably True", "5 – Definitely True"]
+    )
+
+    # Policy preferences (matrix Q77)
+    survey.add_matrix_question(
+        "To what extent do you support or oppose the following policy responses to address AI-driven automation's workforce impact?",
+        [
+            "Expanding unemployment benefits and income subsidies.",
+            "Introducing stricter regulations on AI deployment, such as requiring companies to undergo ethical AI reviews.",
+            "Funding government or private-sector retraining programs to help workers transition to new careers.",
+            "Strengthening labor protections, such as supporting unionization efforts in AI-exposed industries.",
+            "Limiting the number of jobs that AI can automate within companies to protect human employment."
+        ],
+        [
+            "1 – Strongly Oppose", "2 – Oppose", "3 – Slightly Oppose",
+            "4 – Neutral (Neither Oppose Nor Support)",
+            "5 – Slightly Support", "6 – Support", "7 – Strongly Support"
+        ]
+    )
+
+    # Export
+    with open("automation_risk_survey.qsf", "w", encoding="utf-8") as f:
+        f.write(survey.get_qsf_json(indent=2))
+    print("✓ automation_risk_survey.qsf")
+
+
+# ────────────────────────────────────────────────────────────────────────────
+# SURVEY 5 • Friends & Politics
+# ────────────────────────────────────────────────────────────────────────────
+def build_friends_and_politics() -> None:
+    survey = QSFGenerator(
+        survey_name="Friends and Politics",
+        survey_owner_id="UR_me",
+        survey_brand_id="myuni",
+        creator_id="UR_me"
+    )
+
+    # Start at Q78
+    survey.question_id_counter = 77
+
+    # Political-leaning friends
+    friend_scale = [
+        "None of them", "Almost none of them", "A few of them",
+        "About half of them", "Most of them", "Almost all of them",
+        "All of them", "Don't know"
+    ]
+    survey.add_mc_question("How many of your close friends are politically conservative?", friend_scale)
+    survey.add_mc_question("How many of your close friends are politically liberal?", friend_scale)
+    survey.add_mc_question("How many of your close friends are politically moderate?", friend_scale)
+
+    # Moral conviction
+    likert5 = ["Not at all", "Slightly", "Moderately", "Much", "Very much"]
+    survey.add_mc_question(
+        "Earlier you mentioned that your political views are [insert ideology rating – Q3]. "
+        "How much do your political views reflect your moral beliefs and convictions?",
+        likert5
+    )
+    survey.add_mc_question(
+        "How much do your political views come from your fundamental beliefs about right and wrong?",
+        likert5
+    )
+
+    # Demographics
+    survey.add_mc_question("What is your gender?", ["Male", "Female", "Other", "Prefer not to say"])
+    survey.add_mc_question(
+        "What is your race or ethnicity? (Select all that apply)",
+        [
+            "White", "Black or African American", "Hispanic or Latino", "Asian",
+            "American Indian or Alaska Native", "Native Hawaiian or Other Pacific Islander",
+            "Other (please specify)", "Prefer not to say"
+        ],
+        selector="MAVR"
+    )
+    survey.add_te_question(
+        "What is your age? Please enter your age in years (18 – 65; enter 65 if 65 or older).",
+        selector="SL"
+    )
+    survey.add_mc_question(
+        "What is the highest level of school you have completed or the highest degree you have received?",
+        [
+            "Less than high school diploma", "High school diploma or equivalent",
+            "Some college", "Bachelor’s degree", "Graduate degree"
+        ]
+    )
+    survey.add_mc_question(
+        "Thinking about your life these days, do you ever attend religious services, apart from occasional weddings, "
+        "baptisms or funerals?",
+        [
+            "Every week", "Almost every week", "Once or twice a month",
+            "A few times a year", "Never, but I am religious",
+            "Never, I am not religious"
+        ]
+    )
+
+    # Export
+    with open("friends_and_politics_survey.qsf", "w", encoding="utf-8") as f:
+        f.write(survey.get_qsf_json(indent=2))
+    print("✓ friends_and_politics_survey.qsf")
+
+
+# ────────────────────────────────────────────────────────────────────────────
+# MAIN – Build everything
+# ────────────────────────────────────────────────────────────────────────────
+if __name__ == "__main__":
+    print("Building QSF files …")
+    build_political_attitudes()
+    build_occupation_immigration()
+    build_immigration_workforce()
+    build_automation_risk()
+    build_friends_and_politics()
+    print("All surveys generated successfully!")

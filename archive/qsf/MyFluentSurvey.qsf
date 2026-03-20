@@ -1,0 +1,497 @@
+{
+  "SurveyEntry": {
+    "SurveyID": "SV_7adAPjLKe1E3P94",
+    "SurveyName": "Fluent Customer Feedback",
+    "SurveyDescription": "A survey created using the new fluent API.",
+    "SurveyOwnerID": "UR_fluent_user",
+    "SurveyBrandID": "fluent_brand",
+    "DivisionID": null,
+    "SurveyLanguage": "EN",
+    "SurveyActiveResponseSet": "RS_qyDeKvprkPbYeDo",
+    "SurveyStatus": "Inactive",
+    "SurveyStartDate": "0000-00-00 00:00:00",
+    "SurveyExpirationDate": "0000-00-00 00:00:00",
+    "SurveyCreationDate": "2025-06-04 21:20:00",
+    "CreatorID": "UR_fluent_user",
+    "LastModified": "2025-06-04 21:20:00",
+    "LastAccessed": "0000-00-00 00:00:00",
+    "LastActivated": "0000-00-00 00:00:00",
+    "Deleted": null
+  },
+  "SurveyElements": [
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "BL",
+      "PrimaryAttribute": "Survey Blocks",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": [
+        {
+          "Type": "Default",
+          "Description": "General Feedback Section",
+          "ID": "BL_TplPDnx8ssBn5Jh",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID1"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID2"
+            }
+          ]
+        },
+        {
+          "Type": "Standard",
+          "Description": "Product Details",
+          "ID": "BL_093TsY5OKBykbOo",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID3"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID4"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "FL",
+      "PrimaryAttribute": "Survey Flow",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "Flow": [
+          {
+            "ID": "BL_TplPDnx8ssBn5Jh",
+            "Type": "Block",
+            "FlowID": "FL_2"
+          },
+          {
+            "ID": "BL_093TsY5OKBykbOo",
+            "Type": "Standard",
+            "FlowID": "FL_3"
+          }
+        ],
+        "Properties": {
+          "Count": 3
+        },
+        "FlowID": "FL_1",
+        "Type": "Root"
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "PL",
+      "PrimaryAttribute": "Preview Link",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "PreviewType": "Brand",
+        "PreviewID": "8fa9c6dd-1b21-40d0-9350-69d7a95af32a"
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "PROJ",
+      "PrimaryAttribute": "CORE",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": "1.1.0",
+      "Payload": {
+        "ProjectCategory": "CORE",
+        "SchemaVersion": "1.1.0"
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "QC",
+      "PrimaryAttribute": "Survey Question Count",
+      "SecondaryAttribute": "5",
+      "TertiaryAttribute": null,
+      "Payload": {}
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "RS",
+      "PrimaryAttribute": "RS_qyDeKvprkPbYeDo",
+      "SecondaryAttribute": "Default Response Set",
+      "TertiaryAttribute": null,
+      "Payload": {}
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "SCO",
+      "PrimaryAttribute": "Scoring",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "ScoringCategories": [],
+        "ScoringCategoryGroups": [],
+        "ScoringSummaryCategory": null,
+        "ScoringSummaryAfterQuestions": 0,
+        "ScoringSummaryAfterSurvey": 0,
+        "DefaultScoringCategory": null,
+        "AutoScoringCategory": null
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "SO",
+      "PrimaryAttribute": "Survey Options",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "BackButton": "false",
+        "SaveAndContinue": "true",
+        "SurveyProtection": "PublicSurvey",
+        "BallotBoxStuffingPrevention": "true",
+        "NoIndex": "Yes",
+        "SecureResponseFiles": "true",
+        "SurveyExpiration": "None",
+        "SurveyTermination": "DefaultMessage",
+        "Header": "",
+        "Footer": "",
+        "ProgressBarDisplay": "Bar",
+        "PartialData": "+1 week",
+        "ValidationMessage": "",
+        "PreviousButton": "",
+        "NextButton": "",
+        "SurveyTitle": "Qualtrics Survey | Fluent Customer Feedback",
+        "SkinLibrary": "fluent_brand",
+        "SkinType": "templated",
+        "Skin": {
+          "brandingId": null,
+          "templateId": "*base",
+          "overrides": null
+        },
+        "NewScoring": 1,
+        "SurveyMetaDescription": "This survey was programmatically generated.",
+        "SurveyName": "Fluent Customer Feedback"
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID1",
+      "SecondaryAttribute": "Overall, how satisfied are you with our service?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Overall, how satisfied are you with our service?",
+        "DataExportTag": "MCQ1",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Overall, how satisfied are you with our service?",
+        "Choices": {
+          "1": {
+            "Display": "Very dissatisfied"
+          },
+          "2": {
+            "Display": "Dissatisfied"
+          },
+          "3": {
+            "Display": "Neutral"
+          },
+          "4": {
+            "Display": "Satisfied"
+          },
+          "5": {
+            "Display": "Very satisfied"
+          }
+        },
+        "ChoiceOrder": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1,
+        "QuestionID": "QID1",
+        "DefaultChoices": false
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID2",
+      "SecondaryAttribute": "Thank you for your initial feedback. The next section focuses on specifics.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thank you for your initial feedback. The next section focuses on specifics.",
+        "DataExportTag": "DT2",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "SubSelector": null,
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Thank you for your initial feedback. The next section focuses on specifics.",
+        "ChoiceOrder": [],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 1,
+        "QuestionID": "QID2",
+        "DefaultChoices": false,
+        "GradingData": []
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID3",
+      "SecondaryAttribute": "Please rate Product Y on the following:",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please rate Product Y on the following:",
+        "DataExportTag": "MAT3",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline",
+          "ChoiceColumnWidth": 25,
+          "RepeatHeaders": "none",
+          "WhiteSpace": "OFF",
+          "MobileFirst": true,
+          "Autoscale": {
+            "XScale": {
+              "Name": "hedonic",
+              "Type": "likert",
+              "Reverse": false
+            }
+          }
+        },
+        "QuestionDescription": "Please rate Product Y on the following:",
+        "Choices": {
+          "1": {
+            "Display": "Ease of Use"
+          },
+          "2": {
+            "Display": "Feature Set"
+          },
+          "3": {
+            "Display": "Value"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 5,
+        "QuestionID": "QID3",
+        "DefaultChoices": false,
+        "Answers": {
+          "1": {
+            "Display": "Poor"
+          },
+          "2": {
+            "Display": "Fair"
+          },
+          "3": {
+            "Display": "Good"
+          },
+          "4": {
+            "Display": "Excellent"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "ChoiceDataExportTags": false
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID4",
+      "SecondaryAttribute": "Any other comments on Product Y?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Any other comments on Product Y?",
+        "DataExportTag": "FORM4",
+        "QuestionType": "TE",
+        "Selector": "FORM",
+        "SubSelector": null,
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Any other comments on Product Y?",
+        "Choices": {
+          "1": {
+            "Display": "Your comments:",
+            "TextEntryLength": "Essay",
+            "TextEntry": "on"
+          }
+        },
+        "ChoiceOrder": [
+          "1"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 2,
+        "NextAnswerId": 1,
+        "QuestionID": "QID4",
+        "DefaultChoices": false,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID5",
+      "SecondaryAttribute": "Please provide your age (must be 18-99).",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please provide your age (must be 18-99).",
+        "DataExportTag": "FORM5",
+        "QuestionType": "TE",
+        "Selector": "FORM",
+        "SubSelector": null,
+        "DataVisibility": {
+          "Private": false,
+          "Hidden": false
+        },
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please provide your age (must be 18-99).",
+        "Choices": {
+          "1": {
+            "Display": "Age:",
+            "TextEntryLength": "Short",
+            "TextEntryValidation": "ValidNumber",
+            "TextEntry": "on"
+          }
+        },
+        "ChoiceOrder": [
+          "1"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "CustomValidation",
+            "CustomValidation": {
+              "Logic": {
+                "0": {
+                  "0": {
+                    "QuestionID": "QID5",
+                    "QuestionIsInLoop": "no",
+                    "ChoiceLocator": "q://QID5/ChoiceTextEntryValue/1",
+                    "Operator": "GreaterThanOrEqual",
+                    "QuestionIDFromLocator": "QID5",
+                    "LeftOperand": "q://QID5/ChoiceTextEntryValue/1",
+                    "RightOperand": "18",
+                    "Type": "Expression",
+                    "LogicType": "Question",
+                    "Description": "<span class=\"ConjDesc\">If</span> ... <span class=\"OpDesc\">Is Greater Than or Equal to</span> <span class=\"RightOpDesc\"> 18 </span>"
+                  },
+                  "1": {
+                    "QuestionID": "QID5",
+                    "QuestionIsInLoop": "no",
+                    "ChoiceLocator": "q://QID5/ChoiceTextEntryValue/1",
+                    "Operator": "LessThanOrEqual",
+                    "QuestionIDFromLocator": "QID5",
+                    "LeftOperand": "q://QID5/ChoiceTextEntryValue/1",
+                    "RightOperand": "99",
+                    "Type": "Expression",
+                    "LogicType": "Question",
+                    "Description": "<span class=\"ConjDesc\">And</span> ... <span class=\"OpDesc\">Is Less Than or Equal to</span> <span class=\"RightOpDesc\"> 99 </span>",
+                    "Conjuction": "And"
+                  },
+                  "Type": "If"
+                },
+                "Type": "BooleanExpression"
+              },
+              "Message": {
+                "messageID": "MS_KIEGHH4Sx4uQRgi",
+                "subMessageID": "VE_CUSTOM_VALIDATION_0",
+                "libraryID": "SV",
+                "description": "Please enter an age between 18 and 99."
+              }
+            }
+          }
+        },
+        "Language": [],
+        "NextChoiceId": 2,
+        "NextAnswerId": 1,
+        "QuestionID": "QID5",
+        "DefaultChoices": false,
+        "SearchSource": {
+          "AllowFreeResponse": "false"
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_7adAPjLKe1E3P94",
+      "Element": "STAT",
+      "PrimaryAttribute": "Survey Statistics",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "MobileCompatible": true,
+        "ID": "Survey Statistics"
+      }
+    }
+  ]
+}
